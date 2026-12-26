@@ -9,7 +9,7 @@ const MyProjects = () => {
       category: "Web-Site",
       languages: ["Mongodb", "Express","Node", "React", "Socket.io"],
       description:"I have created a real time chatting Application . its include Sign up Sign in and logout functionality User can chat with other users using socket .io user can recieve  and send messages. user can see all messages.and get latest messages . user can start converstion with any user. user  can update their name  profile photo but email cannot be update . i had use MERn and socketio to implement it",
-      codeLink: "https://github.com/Abrar140/Chatt-App.git",
+      codeLink: "https://github.com/m-abrar-se/Chatt-App.git",
       videoLink: "https://youtu.be/CCxrs0QwR68",
     },
     
@@ -18,7 +18,7 @@ const MyProjects = () => {
       category: "Web-Site",
       languages: ["HTML", "CSS", "React"],
       description:"I have created a comprehensive portfolio that showcases my skills, experience, and projects, starting with a welcoming home page, followed by an introduction that shares my background and interests, a skills section that highlights my technical abilities, a projects section that showcases my work on various initiatives, an experience section that outlines my professional journey and achievements, and finally, a contact section that invites visitors to get in touch with me for potential collaborations or opportunities.",
-      codeLink: "https://github.com/Abrar140/Portfolio.git",
+      codeLink: "https://github.com/m-abrar-se/Portfolio.git",
       videoLink: "https://youtu.be/lvVKl_sXbTo",
     },
     {
@@ -27,7 +27,7 @@ const MyProjects = () => {
       languages: ["Express", "EJS", "Node.js", "MongoDB"],
       description:
         "Welcome to my Simple Bloging project! This web application allows users to create, read, update, and delete blogs, complete with user authentication and the ability for users to add comments to blogs.  when uuser is not Sign-In it can  only view blog. it cannot  comment or add a blog ",
-      codeLink: "https://github.com/Abrar140/Simple-Bloging.git",
+      codeLink: "https://github.com/m-abrar-se/Simple-Bloging.git",
       videoLink: "https://youtu.be/AYKQ0kLkLSQ?feature=shared",
     },
     {

@@ -1,70 +1,98 @@
-# Getting Started with Create React App
+# Muhammad Abrar — Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A personal portfolio website built with React. It introduces Muhammad Abrar, highlights his skills and selected projects, and provides ways to get in touch.
+
+## Features
+
+- Responsive navigation between the Home, About Me, Skills, Projects, and Contact sections
+- Home page with a rotating role title, social links, email and phone shortcuts
+- Downloadable CV and copy-email actions
+- About section with education, skills, experience, and interests
+- Project cards with technology tags and links to source code or demos where available
+- Contact form interface
+
+> The contact form currently demonstrates client-side form handling only. It does not send messages to a server or email service.
+
+## Built With
+
+- React 18
+- JavaScript, HTML, and CSS
+- Create React App (`react-scripts`)
+- Font Awesome icons
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js and npm
+- Git (optional, for cloning the repository)
+
+### Install and run
+
+1. Clone the repository and enter the project directory:
+
+	```bash
+	git clone https://github.com/m-abrar-se/Portfolio.git
+	cd Portfolio
+	```
+
+2. Install dependencies:
+
+	```bash
+	npm install
+	```
+
+3. Start the development server:
+
+	```bash
+	npm start
+	```
+
+The site opens at [http://localhost:3000](http://localhost:3000). The development server reloads when source files change.
 
 ## Available Scripts
 
-In the project directory, you can run:
+| Command | Description |
+| --- | --- |
+| `npm start` | Starts the local development server. |
+| `npm test` | Runs tests in watch mode. |
+| `npm run build` | Creates an optimized production build in `build/`. |
+| `npm run eject` | Copies the Create React App configuration into the project. This is a one-way operation and is generally unnecessary. |
 
-### `npm start`
+## Project Structure
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+```text
+src/
+├── App.js                   # Main app and section navigation
+├── App.css                  # App-level styles
+├── index.js                 # React entry point
+└── Components/
+	├── ContactUs/           # Contact form
+	├── Homepage/            # Landing section, links, and CV download
+	├── Introduction/        # Background and education
+	├── MyProjects/          # Project list
+	├── NavBar/              # Responsive navigation
+	├── Project/             # Individual project card
+	└── Skills/              # Technical and soft skills
+```
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Featured Projects
 
-### `npm test`
+The portfolio currently includes project entries for:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Chatting App** — MERN stack and Socket.IO real-time chat application
+- **Simple Blogging** — Node.js, Express, EJS, and MongoDB blogging app
+- **Ticket Price Prediction** — Python machine-learning project
+- **Online Shopping Site**, **Hangman**, and **Online Booking System** — application projects
 
-### `npm run build`
+Some entries include repository or video links in the Projects section of the site.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Contact
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- GitHub: [m-abrar-se](https://github.com/m-abrar-se)
+- LinkedIn: [m-abrar-se](https://www.linkedin.com/in/m-abrar-se/)
+- Email: [muhamadabraramjad@gmail.com](mailto:muhamadabraramjad@gmail.com)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## License
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+No license is currently specified for this repository. Contact the repository owner before reusing its contents.

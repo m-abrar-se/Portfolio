@@ -62,7 +62,7 @@ const Homepage = () => {
         </div>
         <div className="icon-buttons">
           <a
-            href="https://linkedin.com/in/muhammad-abrar-07315a290"
+            href="https://www.linkedin.com/in/m-abrar-se/"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -75,7 +75,7 @@ const Homepage = () => {
             <FontAwesomeIcon icon={faPhone} />
           </a>
           <a
-            href="https://github.com/Abrar140"
+            href="https://github.com/m-abrar-se"
             target="_blank"
             rel="noopener noreferrer"
           >
